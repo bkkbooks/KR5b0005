@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0005/YP-C/v1
+canonical_location: https://kanripo.org/bkk/KR5b0005/YP-C/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 洞玄靈寶諸天世界造化經
+  date: '2015-08-28 23:47:03.467165'
+  source:
+    repository: kanripo
+    path: KR5b0005
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: YP-C
+    label: 【原版道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0005_000-YP-C.yaml, hash: 'sha256:7f467065d8ea21a56485010bdca1030e4bda224e73b1fc790511233111ecc526'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0005_000-YP-C.markers.yaml, hash: 'sha256:6a98c0d1f0ad69af9c7a77c72581ce74496315c368eb8580043bbf872b50aefe'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0005_YP-C_04fangji-06-0019a
+    span:
+    - body
+    - 0
+    - 3394
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:d07a6885fa3e0acb1a558c43ed4aa842b8d80ac0e01d7e7da383e4903fb19ef9

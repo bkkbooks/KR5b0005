@@ -1,0 +1,99 @@
+canonical_identifier: bkk:krp/KR5b0005/CK-KZ-jye/v1
+canonical_location: https://kanripo.org/bkk/KR5b0005/CK-KZ-jye/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 洞玄靈寶諸天世界造化經
+  date: '2015-08-28 23:47:03.467165'
+  source:
+    repository: kanripo
+    path: KR5b0005
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: CK-KZ-jye
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0005_000-CK-KZ-jye.yaml, hash: 'sha256:767eacb7356443a359c98acd5c06148822c14996287cf8d9295ed07f955e5a07'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0005_000-CK-KZ-jye.markers.yaml, hash: 'sha256:ca2f3c5bd2c2cb4901b0b7743e46063743b37f86920fa884b5089db2e1aa6b98'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0005_CK-KZ-jye_000-h2
+    span:
+    - body
+    - 0
+    - 681
+  label: 天尊說經開敘品第一
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5b0005_CK-KZ-jye_000-h3
+    span:
+    - body
+    - 681
+    - 1381
+  label: 崑崙山王四天下品第二¶<md:KR5b0005_HFL_000-003b>
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5b0005_CK-KZ-jye_000-h4
+    span:
+    - body
+    - 1381
+    - 1651
+  label: 日月旋照四天下及天上品第三
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5b0005_CK-KZ-jye_000-h5
+    span:
+    - body
+    - 1651
+    - 2006
+  label: 諸天世界大洞品第四
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5b0005_CK-KZ-jye_000-h6
+    span:
+    - body
+    - 2006
+    - 2610
+  label: 小劫大劫天地敗成品第五
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5b0005_CK-KZ-jye_000-h7
+    span:
+    - body
+    - 2610
+    - 3023
+  label: 九幽地獄品第六
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR5b0005_CK-KZ-jye_000-h8
+    span:
+    - body
+    - 3023
+    - 3329
+  label: 告眾聖品第七¶<md:KR5b0005_HFL_000-012a>
+  type: section
+  level: 2
+hash: sha256:365e5ad9adf4991fa21a5471203e4501093c3b90ed5d619d5fa80088118c9406
